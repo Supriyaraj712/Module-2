@@ -44,7 +44,7 @@ for i in range(n):
         print(num, end=" ")
 
     print()
-    ```
+```
 
 ## Sample Output
 <img width="818" height="145" alt="image" src="https://github.com/user-attachments/assets/7548552c-a306-470b-b771-fa3bc82095b6" />
